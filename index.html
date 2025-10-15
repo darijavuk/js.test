@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTunes app</title>
+      <style>
+            body { font-family: Arial, sans-serif; margin: 40px; max-width: 600px; background-color: aliceblue; }
+            input { width: 100%; padding: 10px; font-size: 16px; background-color: rgb(255, 255, 255); }
+            ul { list-style: none; padding: 0; margin-top: 20px; }
+            li { padding: 6px 0; border-bottom: 1px solid #ccc; }
+            #loader { color: rgb(237, 144, 90); margin-top: 15px; }
+            #message { margin-top: 15px; font-style: italic; color: #555;}
+        </style>
+    <script src="./index.min.js" defer></script>
+</head>
+<body>
+<h2>iTunes Song Search</h2>
+  <input type="text" id="search" placeholder="Type to search songs..." />
+  <div id="loader" style="display:none;">Loading, please wait...</div>
+  <div id="message"></div>
+  <ul id="results"></ul>
+</body>
+</html>
